@@ -1,0 +1,17 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+# Runtime data (created next to the executable in portable mode)
+runtimes/
+projects/
+config/
+downloads/
+logs/
+database/
+backups/
+
+*.log
+*.tsbuildinfo
+.DS_Store
